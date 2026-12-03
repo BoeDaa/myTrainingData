@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T09:13:32.569041",
+  "generated_at": "2026-12-03T11:35:23.592047",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -383,6 +383,80 @@
           "max_hr": 170,
           "avg_cadence": 83.5618,
           "zone": 4
+        }
+      ]
+    },
+    {
+      "activity_id": "i217472235",
+      "date": "2026-12-02",
+      "type": "Run",
+      "name": "Arnhem Hardlopen",
+      "interval_summary": [
+        "5x 5m39s 146bpm",
+        "1x 2m1s 157bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "339s@146bpm82rpm",
+          "duration_secs": 348,
+          "avg_hr": 133,
+          "max_hr": 150,
+          "avg_cadence": 83.37102,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 147,
+          "max_hr": 147,
+          "avg_cadence": 83.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "339s@146bpm82rpm",
+          "duration_secs": 337,
+          "avg_hr": 146,
+          "max_hr": 150,
+          "avg_cadence": 82.31454,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "339s@146bpm82rpm",
+          "duration_secs": 332,
+          "avg_hr": 148,
+          "max_hr": 153,
+          "avg_cadence": 82.50903,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "339s@146bpm82rpm",
+          "duration_secs": 351,
+          "avg_hr": 147,
+          "max_hr": 151,
+          "avg_cadence": 80.71597,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "339s@146bpm82rpm",
+          "duration_secs": 329,
+          "avg_hr": 155,
+          "max_hr": 159,
+          "avg_cadence": 82.46504,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "121s@157bpm82rpm",
+          "duration_secs": 121,
+          "avg_hr": 157,
+          "max_hr": 161,
+          "avg_cadence": 82.19009,
+          "zone": 3
         }
       ]
     }
