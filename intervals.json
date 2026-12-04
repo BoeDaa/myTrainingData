@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:22:54.727117",
+  "generated_at": "2026-12-04T16:10:06.061976",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -456,6 +456,132 @@
           "avg_hr": 157,
           "max_hr": 161,
           "avg_cadence": 82.19009,
+          "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i218162225",
+      "date": "2026-12-04",
+      "type": "Run",
+      "name": "Arnhem - Anaerobic",
+      "interval_summary": [
+        "1x 5m40s 126bpm",
+        "1x 5m28s 144bpm",
+        "1x 3m53s 149bpm",
+        "5x 40s 159bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "340s@126bpm84rpm",
+          "duration_secs": 340,
+          "avg_hr": 126,
+          "max_hr": 142,
+          "avg_cadence": 83.944115,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "328s@144bpm84rpm",
+          "duration_secs": 328,
+          "avg_hr": 144,
+          "max_hr": 149,
+          "avg_cadence": 83.77439,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "233s@149bpm84rpm",
+          "duration_secs": 233,
+          "avg_hr": 149,
+          "max_hr": 156,
+          "avg_cadence": 83.74678,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "40s@159bpm92rpm",
+          "duration_secs": 40,
+          "avg_hr": 159,
+          "max_hr": 171,
+          "avg_cadence": 99.55,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 179,
+          "avg_hr": 154,
+          "max_hr": 172,
+          "avg_cadence": 81.67039,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "40s@159bpm92rpm",
+          "duration_secs": 40,
+          "avg_hr": 161,
+          "max_hr": 172,
+          "avg_cadence": 98.25,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 180,
+          "avg_hr": 153,
+          "max_hr": 170,
+          "avg_cadence": 81.19444,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "40s@159bpm92rpm",
+          "duration_secs": 40,
+          "avg_hr": 164,
+          "max_hr": 173,
+          "avg_cadence": 96.325,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 180,
+          "avg_hr": 160,
+          "max_hr": 174,
+          "avg_cadence": 82.72222,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "40s@159bpm92rpm",
+          "duration_secs": 40,
+          "avg_hr": 157,
+          "max_hr": 159,
+          "avg_cadence": 82.475,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 322,
+          "avg_hr": 145,
+          "max_hr": 156,
+          "avg_cadence": 83.61878,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "40s@159bpm92rpm",
+          "duration_secs": 41,
+          "avg_hr": 153,
+          "max_hr": 156,
+          "avg_cadence": 83.731705,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 26,
+          "avg_hr": 155,
+          "max_hr": 156,
+          "avg_cadence": 84.42308,
           "zone": 3
         }
       ]
