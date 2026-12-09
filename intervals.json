@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T04:55:40.896735",
+  "generated_at": "2026-12-09T18:35:43.518949",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -500,6 +500,80 @@
           "max_hr": 159,
           "avg_cadence": 80.9703,
           "zone": 3
+        }
+      ]
+    },
+    {
+      "activity_id": "i220225720",
+      "date": "2026-12-09",
+      "type": "Run",
+      "name": "La Nucia Hardlopen",
+      "interval_summary": [
+        "5x 5m2s 152bpm",
+        "1x 4s 165bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "302s@152bpm84rpm",
+          "duration_secs": 331,
+          "avg_hr": 138,
+          "max_hr": 153,
+          "avg_cadence": 81.960724,
+          "zone": 1
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 148,
+          "max_hr": 148,
+          "avg_cadence": 84.0,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "302s@152bpm84rpm",
+          "duration_secs": 301,
+          "avg_hr": 150,
+          "max_hr": 156,
+          "avg_cadence": 83.990036,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "302s@152bpm84rpm",
+          "duration_secs": 276,
+          "avg_hr": 151,
+          "max_hr": 156,
+          "avg_cadence": 85.52536,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "302s@152bpm84rpm",
+          "duration_secs": 311,
+          "avg_hr": 155,
+          "max_hr": 169,
+          "avg_cadence": 84.14791,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "302s@152bpm84rpm",
+          "duration_secs": 292,
+          "avg_hr": 165,
+          "max_hr": 172,
+          "avg_cadence": 83.212326,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "4s@165bpm84rpm",
+          "duration_secs": 4,
+          "avg_hr": 165,
+          "max_hr": 167,
+          "avg_cadence": 83.75,
+          "zone": 4
         }
       ]
     }
