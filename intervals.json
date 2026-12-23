@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T14:51:01.470255",
+  "generated_at": "2026-12-23T20:19:15.269949",
   "version": "3.103",
   "script_hash": "504417168730",
   "scan_hours": 72,
@@ -837,6 +837,146 @@
           "max_hr": 156,
           "avg_cadence": 85.75576,
           "zone": 2
+        }
+      ]
+    },
+    {
+      "activity_id": "i226946363",
+      "date": "2026-12-23",
+      "type": "Run",
+      "name": "Arnhem - Kopie van 3x 8 min tempo workout",
+      "interval_summary": [
+        "1x 5m50s 126bpm",
+        "1x 4m11s 139bpm",
+        "3x 4m38s 159bpm",
+        "3x 3m22s 163bpm",
+        "1x 5m58s 155bpm",
+        "1x 2m2s 152bpm",
+        "1x 2m28s 153bpm"
+      ],
+      "intervals": [
+        {
+          "type": "WORK",
+          "label": "350s@126bpm83rpm",
+          "duration_secs": 350,
+          "avg_hr": 126,
+          "max_hr": 136,
+          "avg_cadence": 83.45143,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "251s@139bpm80rpm",
+          "duration_secs": 251,
+          "avg_hr": 139,
+          "max_hr": 145,
+          "avg_cadence": 80.251,
+          "zone": 1
+        },
+        {
+          "type": "WORK",
+          "label": "278s@159bpm85rpm",
+          "duration_secs": 279,
+          "avg_hr": 155,
+          "max_hr": 161,
+          "avg_cadence": 85.139786,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "202s@163bpm84rpm",
+          "duration_secs": 201,
+          "avg_hr": 159,
+          "max_hr": 162,
+          "avg_cadence": 84.46766,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 121,
+          "avg_hr": 149,
+          "max_hr": 161,
+          "avg_cadence": 79.19009,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "278s@159bpm85rpm",
+          "duration_secs": 279,
+          "avg_hr": 158,
+          "max_hr": 164,
+          "avg_cadence": 84.32258,
+          "zone": 3
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 1,
+          "avg_hr": 162,
+          "max_hr": 162,
+          "avg_cadence": 83.0,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "202s@163bpm84rpm",
+          "duration_secs": 200,
+          "avg_hr": 163,
+          "max_hr": 171,
+          "avg_cadence": 83.46,
+          "zone": 4
+        },
+        {
+          "type": "RECOVERY",
+          "duration_secs": 120,
+          "avg_hr": 149,
+          "max_hr": 160,
+          "avg_cadence": 75.575,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "278s@159bpm85rpm",
+          "duration_secs": 275,
+          "avg_hr": 163,
+          "max_hr": 169,
+          "avg_cadence": 85.545456,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "202s@163bpm84rpm",
+          "duration_secs": 204,
+          "avg_hr": 168,
+          "max_hr": 170,
+          "avg_cadence": 85.13725,
+          "zone": 4
+        },
+        {
+          "type": "WORK",
+          "label": "358s@155bpm82rpm",
+          "duration_secs": 358,
+          "avg_hr": 155,
+          "max_hr": 171,
+          "avg_cadence": 82.38268,
+          "zone": 3
+        },
+        {
+          "type": "WORK",
+          "label": "122s@152bpm85rpm",
+          "duration_secs": 122,
+          "avg_hr": 152,
+          "max_hr": 155,
+          "avg_cadence": 84.57377,
+          "zone": 2
+        },
+        {
+          "type": "WORK",
+          "label": "148s@153bpm83rpm",
+          "duration_secs": 148,
+          "avg_hr": 153,
+          "max_hr": 157,
+          "avg_cadence": 82.53378,
+          "zone": 3
         }
       ]
     }
